@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academia Ujier - Cortes de Castilla y León (50 Plazas)</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <span class="badge">50 PLAZAS</span>
+                <h1>Academia Ujier · Cortes de CyL</h1>
+            </div>
+            <nav>
+                <button class="nav-btn active" onclick="showSection('dashboard')">Panel</button>
+                <button class="nav-btn" onclick="showSection('temario')">Temario (Base ECLAP)</button>
+                <button class="nav-btn" onclick="showSection('tests')">Tests por Temas</button>
+                <button class="nav-btn" onclick="showSection('simulacro')">Simulacro Examen</button>
+                <button class="nav-btn" onclick="showSection('fallos')">Repaso Fallos (<span id="fail-count">0</span>)</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- SECCIÓN DASHBOARD -->
+        <section id="dashboard" class="section active">
+            <div class="hero-card">
+                <h2>Preparación Integral Ujier - Cortes de Castilla y León</h2>
+                <p>Plataforma tipo academia con el programa oficial basado en el temario ECLAP / Administración Autonómica y normativa específica de las Cortes de CyL.</p>
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <span class="stat-num" id="stat-total-q">0</span>
+                        <span class="stat-label">Preguntas en Banco</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-num" id="stat-done">0</span>
+                        <span class="stat-label">Tests Realizados</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-num" id="stat-avg">0%</span>
+                        <span class="stat-label">Nota Media</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-num" id="stat-fails">0</span>
+                        <span class="stat-label">Preguntas Falladas</span>
+                    </div>
+                </div>
+                <div class="hero-actions">
+                    <button class="btn btn-primary" onclick="startSimulacro()">Iniciar Simulacro Oficial (30 Preguntas)</button>
+                    <button class="btn btn-secondary" onclick="showSection('temario')">Estudiar Temario</button>
+                </div>
+            </div>
+
+            <div class="info-notice">
+                <h3>Nota sobre la Convocatoria y Temario</h3>
+                <p>El temario incluido abarca tanto los <strong>bloques comunes de la ECLAP</strong> (Constitución Española, Estatuto de Autonomía de Castilla y León, TREBEP, Igualdad, Prevención de Riesgos Laborales, Atención al Ciudadano) como las <strong>materias específicas de Ujier y Reglamento de las Cortes de Castilla y León</strong> (organización parlamentaria, control de accesos, reprografía, correspondencia y protocolo).</p>
+            </div>
+        </section>
+
+        <!-- SECCIÓN TEMARIO -->
+        <section id="temario" class="section">
+            <div class="section-header">
+                <h2>Temario Oficial y Esquemas ECLAP / Cortes CyL</h2>
+                <p>Selecciona un tema para consultar sus puntos clave y realizar su test específico.</p>
+            </div>
+            <div id="temario-list" class="temario-grid"></div>
+        </section>
+
+        <!-- SECCIÓN TESTS POR TEMAS -->
+        <section id="tests" class="section">
+            <div class="section-header">
+                <h2>Entrenamiento por Temas</h2>
+                <p>Practica bloque a bloque con corrección instantánea y explicación legal.</p>
+            </div>
+            <div id="tests-selector" class="tests-grid"></div>
+        </section>
+
+        <!-- SECCIÓN SIMULACRO / ZONA DE EXAMEN -->
+        <section id="simulacro" class="section">
+            <div class="quiz-container" id="quiz-area">
+                <div class="quiz-header">
+                    <div>
+                        <span class="quiz-tag" id="quiz-title">Simulacro de Examen</span>
+                        <p class="quiz-subtitle" id="quiz-subtitle">Penalización: cada 3 fallos resta 1 acierto (criterio habitual oposición).</p>
+                    </div>
+                    <div class="timer-box" id="timer-box">⏱️ <span id="timer">30:00</span></div>
+                </div>
+                
+                <div class="progress-bar">
+                    <div class="progress-fill" id="quiz-progress"></div>
+                </div>
+
+                <div id="questions-container"></div>
+
+                <div class="quiz-footer">
+                    <button class="btn btn-secondary" onclick="showSection('dashboard')">Cancelar</button>
+                    <button class="btn btn-primary" id="submit-quiz-btn" onclick="gradeQuiz()">Corregir y Ver Nota</button>
+                </div>
+            </div>
+
+            <!-- RESULTADOS -->
+            <div id="quiz-results" class="results-card hidden">
+                <h2>Resultados de la Prueba</h2>
+                <div class="score-circle">
+                    <span id="final-score">0.00</span>
+                    <small>/ 10</small>
+                </div>
+                <div class="results-breakdown">
+                    <span class="res-ok">✅ Aciertos: <strong id="res-correct">0</strong></span>
+                    <span class="res-bad">❌ Fallos: <strong id="res-wrong">0</strong></span>
+                    <span class="res-blank">⚪ En blanco: <strong id="res-blank">0</strong></span>
+                </div>
+                <p id="res-feedback" class="feedback-msg"></p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary" onclick="reviewAnswers()">Revisar Preguntas y Explicaciones</button>
+                    <button class="btn btn-secondary" onclick="showSection('dashboard')">Volver al Panel</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN REPASO DE FALLOS -->
+        <section id="fallos" class="section">
+            <div class="section-header">
+                <h2>Cuaderno de Fallos</h2>
+                <p>Aquí se guardan automáticamente las preguntas que fallas en tus tests para que puedas repasarlas.</p>
+            </div>
+            <div id="fallos-container"></div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Plataforma de Estudio · Oposición Cuerpo Subalterno / Ujier Cortes de Castilla y León (50 Plazas)</p>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
