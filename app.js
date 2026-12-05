@@ -1,13 +1,12 @@
 let currentQuestions = [];
 let timerInterval = null;
-let timeRemaining = 1800; // 30 mins
+let timeRemaining = 1800;
 let userStats = JSON.parse(localStorage.getItem('ujier_stats')) || {
     testsDone: 0,
     scores: [],
     failedIndices: []
 };
 
-// Inicialización
 document.addEventListener('DOMContentLoaded', () => {
     renderTemario();
     renderTestsSelector();
@@ -18,19 +17,20 @@ document.addEventListener('DOMContentLoaded', () => {
 function showSection(sectionId) {
     document.querySelectorAll('.section').forEach(sec => sec.classList.remove('active'));
     document.querySelectorAll('.nav-btn').forEach(btn => btn.classList.remove('active'));
-    
-    document.getElementById(sectionId).classList.add('active');
-    
-    // Activar botón correspondiente
-    const navButtons = document.querySelectorAll('.nav-btn');
-    navButtons.forEach(btn => {
-        if (btn.getAttribute('onclick') && btn.getAttribute('onclick').includes(sectionId)) {
-            btn.classList.add('active');
-        }
-    });
+
+    const targetSection = document.getElementById(sectionId);
+    if (targetSection) {
+        targetSection.classList.add('active');
+    }
+
+    const activeBtn = document.querySelector(`.nav-btn[data-section="${sectionId}"]`);
+    if (activeBtn) {
+        activeBtn.classList.add('active');
+    }
 
     if (sectionId === 'fallos') renderFallos();
     if (sectionId === 'dashboard') updateDashboardStats();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
 function updateDashboardStats() {
@@ -42,7 +42,7 @@ function updateDashboardStats() {
     if (userStats.scores.length > 0) {
         const sum = userStats.scores.reduce((a, b) => a + b, 0);
         const avg = (sum / userStats.scores.length).toFixed(1);
-        document.getElementById('stat-avg').textContent = avg + ' / 10';
+        document.getElementById('stat-avg').textContent = `${avg} / 10`;
     } else {
         document.getElementById('stat-avg').textContent = '0.0';
     }
@@ -51,20 +51,20 @@ function updateDashboardStats() {
 function renderTemario() {
     const container = document.getElementById('temario-list');
     container.innerHTML = TEMARIO_DATA.map(tema => `
-        <div class="card">
+        <article class="card">
             <div>
                 <span class="card-tag">${tema.bloque}</span>
                 <h3>${tema.titulo}</h3>
                 <p class="card-summary">${tema.resumen}</p>
                 <div class="key-points">
-                    <strong>Puntos clave examen:</strong>
+                    <strong>Puntos clave</strong>
                     <ul>
                         ${tema.puntosClave.map(p => `<li>${p}</li>`).join('')}
                     </ul>
                 </div>
             </div>
-            <button class="btn btn-primary" onclick="startTemaTest(${tema.id})">Hacer Test del Tema ${tema.id}</button>
-        </div>
+            <button type="button" class="btn btn-primary" onclick="startTemaTest(${tema.id})">Practicar Tema ${tema.id}</button>
+        </article>
     `).join('');
 }
 
@@ -73,26 +73,26 @@ function renderTestsSelector() {
     let html = TEMARIO_DATA.map(tema => {
         const count = QUESTIONS_DB.filter(q => q.tema === tema.id).length;
         return `
-            <div class="card">
+            <article class="card">
                 <div>
                     <span class="card-tag">${tema.bloque}</span>
                     <h3>Test ${tema.titulo}</h3>
-                    <p class="card-summary">Batería de ${count} preguntas tipo test sobre este tema específico.</p>
+                    <p class="card-summary">Batería de ${count} preguntas con corrección y explicación detallada.</p>
                 </div>
-                <button class="btn btn-primary" onclick="startTemaTest(${tema.id})">Comenzar Test (${count} preg.)</button>
-            </div>
+                <button type="button" class="btn btn-primary" onclick="startTemaTest(${tema.id})">Empezar Test (${count})</button>
+            </article>
         `;
     }).join('');
 
     html += `
-        <div class="card" style="border-color: var(--primary); background: #fffafa;">
+        <article class="card card-featured">
             <div>
-                <span class="card-tag" style="background: var(--primary); color: white;">EXAMEN COMPLETO</span>
-                <h3>Simulacro General Cortes de CyL</h3>
-                <p class="card-summary">Mezcla aleatoria de todos los bloques (ECLAP + Reglamento Cortes + Funciones Ujier) con cronómetro.</p>
+                <span class="card-tag card-tag-featured">Simulacro General</span>
+                <h3>Examen Completo Cortes de CyL</h3>
+                <p class="card-summary">Selección aleatoria de hasta 30 preguntas de todos los bloques con cronómetro y penalización.</p>
             </div>
-            <button class="btn btn-primary" onclick="startSimulacro()">Iniciar Simulacro Completo</button>
-        </div>
+            <button type="button" class="btn btn-primary" onclick="startSimulacro()">Iniciar Simulacro</button>
+        </article>
     `;
     container.innerHTML = html;
 }
@@ -111,25 +111,25 @@ function startTemaTest(temaId) {
     const questions = QUESTIONS_DB
         .map((q, index) => ({ ...q, originalIndex: index }))
         .filter(q => q.tema === temaId);
-    
-    launchQuiz(`Test: ${tema.titulo}`, shuffleArray(questions), 15);
+
+    launchQuiz(`Test · ${tema.titulo}`, shuffleArray(questions), 15);
 }
 
 function startSimulacro() {
     const allQuestions = QUESTIONS_DB.map((q, index) => ({ ...q, originalIndex: index }));
     const selected = shuffleArray(allQuestions).slice(0, 30);
-    launchQuiz("Simulacro Oficial · Oposición Ujier Cortes CyL", selected, 30);
+    launchQuiz('Simulacro Oficial · Cortes de Castilla y León', selected, 30);
 }
 
 function launchQuiz(title, questions, minutes) {
     currentQuestions = questions;
     showSection('simulacro');
-    
+
     document.getElementById('quiz-area').classList.remove('hidden');
     document.getElementById('quiz-results').classList.add('hidden');
-    document.getElementById('submit-quiz-btn').style.display = 'inline-block';
+    document.getElementById('submit-quiz-btn').style.display = 'inline-flex';
     document.getElementById('quiz-title').textContent = title;
-    document.getElementById('quiz-progress').style.width = '0%';
+    updateProgress();
 
     const qContainer = document.getElementById('questions-container');
     qContainer.innerHTML = currentQuestions.map((q, idx) => `
@@ -144,13 +144,12 @@ function launchQuiz(title, questions, minutes) {
                 `).join('')}
             </div>
             <div class="explanation-box" id="exp-${idx}">
-                <strong>Fundamento / Explicación:</strong> ${q.explicacion}
+                <strong>Explicación:</strong> ${q.explicacion}
             </div>
         </div>
     `).join('');
 
     startTimer(minutes * 60);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
 function updateProgress() {
@@ -161,8 +160,10 @@ function updateProgress() {
             answered++;
         }
     }
-    const pct = (answered / total) * 100;
-    document.getElementById('quiz-progress').style.width = pct + '%';
+    const pct = total > 0 ? Math.round((answered / total) * 100) : 0;
+    document.getElementById('quiz-progress').style.width = `${pct}%`;
+    document.getElementById('progress-text').textContent = `${answered} de ${total} respondidas`;
+    document.getElementById('progress-pct').textContent = `${pct}%`;
 }
 
 function startTimer(seconds) {
@@ -175,7 +176,6 @@ function startTimer(seconds) {
         updateTimerDisplay();
         if (timeRemaining <= 0) {
             clearInterval(timerInterval);
-            alert("¡Tiempo finalizado! Se procederá a corregir el examen automáticamente.");
             gradeQuiz();
         }
     }, 1000);
@@ -184,7 +184,7 @@ function startTimer(seconds) {
 function updateTimerDisplay() {
     const mins = Math.floor(timeRemaining / 60);
     const secs = timeRemaining % 60;
-    document.getElementById('timer').textContent = 
+    document.getElementById('timer').textContent =
         `${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
 }
 
@@ -199,16 +199,14 @@ function gradeQuiz() {
         const expBox = document.getElementById(`exp-${idx}`);
         expBox.style.display = 'block';
 
-        // Marcar siempre la correcta en verde
         document.getElementById(`opt-${idx}-${q.correcta}`).classList.add('option-correct');
 
         if (!selected) {
             blank++;
         } else {
-            const val = parseInt(selected.value);
+            const val = parseInt(selected.value, 10);
             if (val === q.correcta) {
                 correct++;
-                // Si estaba en fallos y la acierta, la quitamos de fallos
                 userStats.failedIndices = userStats.failedIndices.filter(i => i !== q.originalIndex);
             } else {
                 wrong++;
@@ -220,9 +218,10 @@ function gradeQuiz() {
         }
     });
 
-    // Fórmula oposición: cada 3 fallos resta 1 acierto
     const netHits = Math.max(0, correct - (wrong / 3));
-    const score10 = ((netHits / currentQuestions.length) * 10).toFixed(2);
+    const score10 = currentQuestions.length > 0
+        ? ((netHits / currentQuestions.length) * 10).toFixed(2)
+        : '0.00';
 
     userStats.testsDone++;
     userStats.scores.push(parseFloat(score10));
@@ -235,11 +234,11 @@ function gradeQuiz() {
 
     const feedback = document.getElementById('res-feedback');
     if (parseFloat(score10) >= 8) {
-        feedback.textContent = "¡Excelente nivel! Estás en puntuación de plaza.";
+        feedback.textContent = 'Muy buen nivel. Mantén el ritmo de repaso para consolidar plaza.';
     } else if (parseFloat(score10) >= 5) {
-        feedback.textContent = "Aprobado. Sigue repasando los fallos para asegurar plaza entre los 50 mejores.";
+        feedback.textContent = 'Buen resultado. Repasa los fallos para afinar aún más.';
     } else {
-        feedback.textContent = "Necesitas reforzar el temario. Revisa las explicaciones justo debajo.";
+        feedback.textContent = 'Toca reforzar conceptos. Revisa cada explicación debajo de las preguntas.';
     }
 
     document.getElementById('submit-quiz-btn').style.display = 'none';
@@ -255,7 +254,7 @@ function reviewAnswers() {
 function renderFallos() {
     const container = document.getElementById('fallos-container');
     if (userStats.failedIndices.length === 0) {
-        container.innerHTML = `<div class="card"><p>¡Enhorabuena! No tienes preguntas falladas pendientes de repaso.</p></div>`;
+        container.innerHTML = `<div class="card"><p class="card-summary">No tienes preguntas falladas pendientes de repaso.</p></div>`;
         return;
     }
 
@@ -266,8 +265,8 @@ function renderFallos() {
             <div class="question-block">
                 <span class="card-tag">Tema ${q.tema}</span>
                 <div class="question-title">${i + 1}. ${q.pregunta}</div>
-                <p style="color: var(--success); font-weight: 600; margin-bottom: 8px;">
-                    ✅ Respuesta correcta: ${String.fromCharCode(65 + q.correcta)}) ${q.opciones[q.correcta]}
+                <p style="color: var(--success); font-weight: 700; margin-bottom: 8px;">
+                    Respuesta correcta: ${String.fromCharCode(65 + q.correcta)}) ${q.opciones[q.correcta]}
                 </p>
                 <div class="explanation-box" style="display: block;">
                     <strong>Explicación:</strong> ${q.explicacion}
