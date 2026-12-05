@@ -1,448 +1,475 @@
 const TEMARIO_DATA = [
     {
         id: 1,
-        bloque: "Bloque I · ECLAP Común",
-        titulo: "Tema 1: La Constitución Española de 1978",
-        resumen: "Estructura, principios generales, derechos y deberes fundamentales. La Corona y las Cortes Generales.",
+        bloque: "Derecho Constitucional y Autonómico",
+        titulo: "La Constitución Española de 1978",
+        resumen: "Principios estructurales, derechos fundamentales, Corona, Cortes Generales y organización territorial.",
         puntosClave: [
-            "Aprobada por las Cortes el 31 de octubre de 1978, ratificada en referéndum el 6 de diciembre y publicada el 29 de diciembre de 1978.",
-            "Consta de 169 artículos, divididos en un Título Preliminar y 10 Títulos.",
-            "Valores superiores (Art. 1.1): libertad, justicia, igualdad y pluralismo político.",
-            "Derechos fundamentales y libertades públicas: Sección 1ª del Capítulo II del Título I (Arts. 15 a 29)."
+            "Estado social y democrático de Derecho; valores superiores (art. 1.1): libertad, justicia, igualdad y pluralismo político.",
+            "Derechos fundamentales y libertades públicas (arts. 15 a 29) y garantías básicas.",
+            "Organización territorial del Estado (Título VIII): municipios, provincias y Comunidades Autónomas."
         ]
     },
     {
         id: 2,
-        bloque: "Bloque I · ECLAP Común",
-        titulo: "Tema 2: El Estatuto de Autonomía de Castilla y León",
-        resumen: "L.O. 14/2007, de reforma del Estatuto de Autonomía de Castilla y León. Instituciones básicas y propias.",
+        bloque: "Derecho Constitucional y Autonómico",
+        titulo: "Estatuto de Autonomía de Castilla y León",
+        resumen: "Naturaleza institucional de la Comunidad, competencias y órganos principales de gobierno y representación.",
         puntosClave: [
-            "Instituciones básicas (Art. 19): Las Cortes de Castilla y León, el Presidente de la Junta y la Junta de Castilla y León.",
-            "Instituciones propias: Procurador del Común, Consejo Consultivo, Consejo de Cuentas y Consejo Económico y Social.",
-            "Las Cortes de Castilla y León representan al pueblo de Castilla y León y ejercen la potestad legislativa.",
-            "Sede de las Cortes de Castilla y León: Valladolid."
+            "Castilla y León como Comunidad Autónoma histórica y de autogobierno dentro del Estado español.",
+            "Instituciones básicas: las Cortes de Castilla y León, la Junta y el Presidente de la Junta.",
+            "Competencias exclusivas, de desarrollo normativo y de ejecución en el marco estatutario."
         ]
     },
     {
         id: 3,
-        bloque: "Bloque II · Específico Cortes CyL",
-        titulo: "Tema 3: Reglamento de las Cortes de Castilla y León",
-        resumen: "Organización y funcionamiento de la Cámara: Mesa, Presidencia, Junta de Portavoces, Pleno y Comisiones.",
+        bloque: "Cortes de Castilla y León",
+        titulo: "Composición, Funciones y Órganos de las Cortes de CyL",
+        resumen: "Representación democrática, potestad legislativa, presupuestos, control a la Junta y órganos rectores.",
         puntosClave: [
-            "La Mesa es el órgano rector de las Cortes y ostenta la representación colegiada de la Cámara.",
-            "Composición de la Mesa: Presidente, dos Vicepresidentes y tres Secretarios.",
-            "La Junta de Portavoces se reúne bajo la presidencia del Presidente de las Cortes.",
-            "Los Procuradores gozan de inviolabilidad por las opiniones manifestadas en el ejercicio de sus funciones."
+            "Representan al pueblo de Castilla y León, ejercen la potestad legislativa y aprueban los presupuestos.",
+            "Impulsan y controlan la acción de la Junta de Castilla y León.",
+            "Órganos: Presidencia, Mesa, Junta de Portavoces, Pleno y Comisiones."
         ]
     },
     {
         id: 4,
-        bloque: "Bloque I · ECLAP Común",
-        titulo: "Tema 4: Estatuto Básico del Empleado Público (TREBEP)",
-        resumen: "Real Decreto Legislativo 5/2015. Clases de personal, derechos, deberes, régimen disciplinario y situaciones.",
+        bloque: "Cortes de Castilla y León",
+        titulo: "Reglamento de las Cortes de Castilla y León",
+        resumen: "Régimen de sesiones, disciplina y orden en la Cámara, estatuto de procuradores y tramitación.",
         puntosClave: [
-            "Clases de empleados: funcionarios de carrera, funcionarios interinos, personal laboral y personal eventual.",
-            "Grupo C, Subgrupo C2: se exige título de Graduado en Educación Secundaria Obligatoria.",
-            "Agrupaciones profesionales (Disposición Adicional 6ª): sin requisito de titulación académica.",
-            "Faltas disciplinarias: muy graves, graves y leves."
+            "La Presidencia dirige los debates, mantiene el orden y ostenta la representación de la Cámara.",
+            "Publicidad de las sesiones plenarias, régimen de acreditaciones y acceso al recinto.",
+            "Iniciativas: proyectos y proposiciones de ley, preguntas, interpelaciones, PNL y mociones."
         ]
     },
     {
         id: 5,
-        bloque: "Bloque I · ECLAP Común",
-        titulo: "Tema 5: Igualdad de Género, Discapacidad y Prevención (PRL)",
-        resumen: "Ley Orgánica 3/2007 de Igualdad, Ley 1/2003 de Igualdad de Oportunidades de CyL y Ley 31/1995 de PRL.",
+        bloque: "Administración Pública y Igualdad",
+        titulo: "El Procedimiento Administrativo y Atención Ciudadana",
+        resumen: "Principios de actuación administrativa, registros, cómputo de plazos y derechos de los interesados.",
         puntosClave: [
-            "Principio de igualdad de trato entre mujeres y hombres: ausencia de toda discriminación directa o indirecta.",
-            "Ley 31/1995 de Prevención de Riesgos Laborales: derecho de los trabajadores a una protección eficaz.",
-            "Manipulación manual de cargas (RD 487/1997): peso máximo recomendado en condiciones ideales de 25 kg.",
-            "Accesibilidad universal y atención a personas con discapacidad en edificios públicos."
+            "Eficacia, jerarquía, descentralización, desconcentración y coordinación con sometimiento a la ley y al Derecho.",
+            "Derecho a ser tratados con respeto y deferencia por autoridades y empleados públicos.",
+            "Registro de entrada/salida de documentos, información general y orientación al ciudadano."
         ]
     },
     {
         id: 6,
-        bloque: "Bloque II · Específico Ujier",
-        titulo: "Tema 6: Funciones del Ujier, Control de Accesos y Reprografía",
-        resumen: "Vigilancia y custodia de instalaciones, atención al público, correspondencia, paquetería y manejo de máquinas.",
+        bloque: "Administración Pública y Igualdad",
+        titulo: "El Empleado Público (TREBEP)",
+        resumen: "Clases de personal, principios éticos y de conducta, derechos, deberes y régimen disciplinario.",
         puntosClave: [
-            "Control de accesos: identificación de visitantes, entrega de acreditaciones y supervisión mediante escáner/arco.",
-            "Asistencia en el hemiciclo y salas de comisiones: reparto de documentación, atención a los Procuradores y cierre de puertas durante votaciones.",
-            "Correspondencia y franquicias postales: clasificación, franqueo, certificado y acuse de recibo.",
-            "Reprografía: manejo de fotocopiadoras multifunción, encuadernadoras, destructoras y mantenimiento básico."
+            "Clases de empleados públicos: funcionarios de carrera, interinos, personal laboral y personal eventual.",
+            "Deberes: objetividad, integridad, neutralidad, responsabilidad, confidencialidad y diligencia.",
+            "Faltas disciplinarias: muy graves, graves y leves."
+        ]
+    },
+    {
+        id: 7,
+        bloque: "Administración Pública y Igualdad",
+        titulo: "Igualdad Efectiva de Mujeres y Hombres y No Discriminación",
+        resumen: "Igualdad de trato y oportunidades, discriminación directa e indirecta y políticas activas.",
+        puntosClave: [
+            "Principio de igualdad de trato y oportunidades en el acceso, condiciones y promoción del empleo.",
+            "Discriminación directa e indirecta, acoso sexual y acoso por razón de sexo.",
+            "Transversalidad del enfoque de género y lenguaje respetuoso e inclusivo."
+        ]
+    },
+    {
+        id: 8,
+        bloque: "Funciones de Ujier y Prevención",
+        titulo: "Funciones del Ujier / Subalterno en la Cámara",
+        resumen: "Control de accesos, atención en conserjería y salas, reparto interno, reprografía y cierre.",
+        puntosClave: [
+            "Vigilancia y control de accesos, información orientativa y atención a procuradores, personal y visitantes.",
+            "Recepción, clasificación y reparto interno de correspondencia, valijas y documentación parlamentaria.",
+            "Trabajos de reprografía, encuadernación, traslado de material y apertura/cierre de dependencias."
+        ]
+    },
+    {
+        id: 9,
+        bloque: "Funciones de Ujier y Prevención",
+        titulo: "Atención al Público, Protocolo Básico y Confidencialidad",
+        resumen: "Calidad en el trato presencial y telefónico, discreción profesional y resolución de incidencias.",
+        puntosClave: [
+            "Trato cordial, claro, paciente y resolutivo tanto en presencia como por teléfono.",
+            "Respeto a las normas protocolarias y de uso de espacios en actos y sesiones parlamentarias.",
+            "Deber de sigilo sobre datos personales, expedientes y asuntos conocidos por razón del servicio."
+        ]
+    },
+    {
+        id: 10,
+        bloque: "Funciones de Ujier y Prevención",
+        titulo: "Prevención de Riesgos Laborales y Emergencias",
+        resumen: "Seguridad en el puesto de trabajo, ergonomía en cargas y actuaciones ante emergencias o evacuación.",
+        puntosClave: [
+            "Derechos y obligaciones del trabajador en prevención de riesgos laborales y uso de EPI.",
+            "Ergonomía: manipulación manual de cargas, posturas forzadas y orden y limpieza en zonas de paso.",
+            "Actuación ante avisos de emergencia, evacuación ordenada y comunicación inmediata de riesgos."
         ]
     }
 ];
 
 const QUESTIONS_DB = [
-    // TEMA 1: CONSTITUCIÓN ESPAÑOLA
     {
         tema: 1,
-        pregunta: "¿En qué fecha fue sancionada y promulgada la Constitución Española por el Rey Juan Carlos I?",
+        pregunta: "¿Cuáles son los valores superiores del ordenamiento jurídico según el artículo 1.1 de la Constitución Española?",
         opciones: [
-            "31 de octubre de 1978",
-            "6 de diciembre de 1978",
-            "27 de diciembre de 1978",
-            "29 de diciembre de 1978"
-        ],
-        correcta: 2,
-        explicacion: "Fue aprobada por las Cortes el 31 de octubre, ratificada en referéndum el 6 de diciembre, sancionada por el Rey el 27 de diciembre y publicada en el BOE el 29 de diciembre de 1978."
-    },
-    {
-        tema: 1,
-        pregunta: "Según el artículo 1.1 de la Constitución Española, ¿cuáles son los valores superiores del ordenamiento jurídico?",
-        opciones: [
-            "Libertad, justicia, igualdad y pluralismo político",
-            "Libertad, seguridad jurídica, igualdad y solidaridad",
-            "Democracia, justicia, igualdad y monarquía parlamentaria",
-            "Soberanía nacional, libertad, justicia y legalidad"
+            "La libertad, la justicia, la igualdad y el pluralismo político",
+            "La unidad, la soberanía, la legalidad y la solidaridad",
+            "La libertad, la seguridad, la igualdad y la participación",
+            "La justicia, el orden, la equidad y el pluralismo social"
         ],
         correcta: 0,
-        explicacion: "El artículo 1.1 establece literalmente: 'España se constituye en un Estado social y democrático de Derecho, que propugna como valores superiores de su ordenamiento jurídico la libertad, la justicia, la igualdad y el pluralismo político'."
+        explicacion: "El artículo 1.1 CE proclama la libertad, la justicia, la igualdad y el pluralismo político como valores superiores del ordenamiento jurídico."
     },
     {
         tema: 1,
-        pregunta: "¿Qué Título de la Constitución Española está dedicado a las Cortes Generales?",
+        pregunta: "¿Qué artículos de la Constitución Española regulan los derechos fundamentales y las libertades públicas?",
         opciones: [
-            "Título II",
-            "Título III",
-            "Título IV",
-            "Título V"
+            "Los artículos 10 a 14",
+            "Los artículos 15 a 29",
+            "Los artículos 30 a 38",
+            "Los artículos 39 a 52"
         ],
         correcta: 1,
-        explicacion: "El Título II trata de la Corona, y el Título III (artículos 66 a 96) regula las Cortes Generales."
+        explicacion: "Los artículos 15 a 29 integran la Sección 1.ª del Capítulo II del Título I, dedicada a los derechos fundamentales y de las libertades públicas."
     },
     {
         tema: 1,
-        pregunta: "¿Cuál de los siguientes derechos NO está comprendido en la Sección 1ª del Capítulo II del Título I (artículos 15 a 29)?",
+        pregunta: "Según el artículo 137 de la Constitución Española, el Estado se organiza territorialmente en:",
         opciones: [
-            "Derecho a la educación",
-            "Derecho de sindicación",
-            "Derecho a la propiedad privada",
-            "Derecho a la tutela judicial efectiva"
-        ],
-        correcta: 2,
-        explicacion: "El derecho a la propiedad privada está en el artículo 33 (Sección 2ª), por lo que no goza de la protección reforzada del recurso de amparo constitucional."
-    },
-    {
-        tema: 1,
-        pregunta: "¿Cuántos artículos tiene la Constitución Española de 1978?",
-        opciones: [
-            "165 artículos",
-            "169 artículos",
-            "172 artículos",
-            "159 artículos"
+            "Municipios, comarcas y Comunidades Autónomas",
+            "Municipios, provincias y en las Comunidades Autónomas que se constituyan",
+            "Provincias, mancomunidades y regiones autónomas",
+            "Municipios, partidos judiciales y Comunidades Autónomas"
         ],
         correcta: 1,
-        explicacion: "La Constitución Española consta de 169 artículos, además de 4 disposiciones adicionales, 9 transitorias, 1 derogatoria y 1 final."
+        explicacion: "El artículo 137 CE establece que el Estado se organiza territorialmente en municipios, en provincias y en las Comunidades Autónomas que se constituyan."
     },
     {
-        tema: 1,
-        pregunta: "Según el artículo 14 de la Constitución, los españoles son iguales ante la ley, sin que pueda prevalecer discriminación alguna por razón de:",
+        tema: 2,
+        pregunta: "¿Cuáles son las instituciones básicas de la Comunidad Autónoma de Castilla y León según su Estatuto de Autonomía?",
         opciones: [
-            "Nacimiento, raza, sexo, religión, opinión o cualquier otra condición o circunstancia personal o social",
-            "Edad, residencia, estado civil o ideología exclusivamente",
-            "Nacimiento, lengua, patrimonio o afiliación sindical",
-            "Raza, sexo, vecindad civil o condición económica"
+            "Las Cortes de Castilla y León, la Junta y el Presidente de la Junta",
+            "El Parlamento autonómico, el Senado y el Consejo de Ministros",
+            "Las Diputaciones Provinciales, los Ayuntamientos y el Defensor del Pueblo",
+            "La Junta de Castilla y León, el Tribunal Superior y las Delegaciones del Gobierno"
         ],
         correcta: 0,
-        explicacion: "Literalidad exacta del artículo 14 de la Constitución Española."
+        explicacion: "El Estatuto de Autonomía de Castilla y León configura como instituciones básicas de la Comunidad a las Cortes de Castilla y León, la Junta y el Presidente de la Junta."
     },
-
-    // TEMA 2: ESTATUTO DE AUTONOMÍA DE CASTILLA Y LEÓN
     {
         tema: 2,
-        pregunta: "Según el artículo 19 del Estatuto de Autonomía de Castilla y León, son instituciones básicas de la Comunidad:",
+        pregunta: "En el marco del Estatuto de Autonomía de Castilla y León, ¿a qué institución corresponde el ejercicio de la potestad legislativa propia de la Comunidad?",
         opciones: [
-            "Las Cortes de Castilla y León, el Presidente de la Junta y la Junta de Castilla y León",
-            "Las Cortes de Castilla y León, la Junta y el Procurador del Común",
-            "El Presidente de la Junta, el Consejo Consultivo y las Diputaciones Provinciales",
-            "Las Cortes de Castilla y León, el Tribunal Superior de Justicia y la Junta"
+            "A las Cortes de Castilla y León",
+            "A la Junta de Castilla y León en todo caso",
+            "A las Diputaciones Provinciales",
+            "A la Presidencia de la Junta"
         ],
         correcta: 0,
-        explicacion: "El artículo 19.1 enumera como instituciones básicas: las Cortes de Castilla y León, el Presidente de la Junta y la Junta de Castilla y León. El Procurador del Común o el Consejo Consultivo son instituciones propias (art. 19.2)."
+        explicacion: "Las Cortes de Castilla y León representan al pueblo de la Comunidad y ejercen la potestad legislativa."
     },
     {
         tema: 2,
-        pregunta: "¿Por qué norma fue aprobada la vigente reforma del Estatuto de Autonomía de Castilla y León?",
+        pregunta: "¿Qué tipo de competencias puede asumir la Comunidad de Castilla y León conforme a su Estatuto de Autonomía?",
         opciones: [
-            "Ley Orgánica 4/1983, de 25 de febrero",
-            "Ley Orgánica 14/2007, de 30 de noviembre",
-            "Ley Orgánica 11/1994, de 24 de marzo",
-            "Ley 3/2001, de 3 de julio"
-        ],
-        correcta: 1,
-        explicacion: "La Ley Orgánica 14/2007, de 30 de noviembre, aprobó la reforma integral del Estatuto de Autonomía de Castilla y León."
-    },
-    {
-        tema: 2,
-        pregunta: "¿Cuál es la circunscripción electoral para las elecciones a las Cortes de Castilla y León?",
-        opciones: [
-            "La Comunidad Autónoma en distrito único",
-            "La provincia",
-            "El partido judicial",
-            "La comarca"
-        ],
-        correcta: 1,
-        explicacion: "Según el artículo 21 del Estatuto de Autonomía, la circunscripción electoral es la provincia, asignándose a cada una un número mínimo de tres Procuradores y uno más por cada 45.000 habitantes o fracción superior a 22.500."
-    },
-    {
-        tema: 2,
-        pregunta: "¿Quién elige al Presidente de la Junta de Castilla y León?",
-        opciones: [
-            "El Rey directamente a propuesta del Gobierno de la Nación",
-            "Las Cortes de Castilla y León de entre sus miembros",
-            "Los ciudadanos mediante elección directa en urna separada",
-            "El Consejo Consultivo de Castilla y León"
-        ],
-        correcta: 1,
-        explicacion: "El Presidente de la Junta es elegido por las Cortes de Castilla y León de entre sus miembros y nombrado por el Rey (Art. 26 Estatuto)."
-    },
-    {
-        tema: 2,
-        pregunta: "¿Cuál de las siguientes NO es una institución propia de la Comunidad de Castilla y León según el Estatuto?",
-        opciones: [
-            "El Procurador del Común",
-            "El Consejo de Cuentas",
-            "El Consejo Económico y Social",
-            "El Tribunal de Cuentas"
-        ],
-        correcta: 3,
-        explicacion: "El Tribunal de Cuentas es un órgano estatal (art. 136 CE). El órgano autonómico equivalente en CyL es el Consejo de Cuentas."
-    },
-
-    // TEMA 3: REGLAMENTO DE LAS CORTES DE CASTILLA Y LEÓN
-    {
-        tema: 3,
-        pregunta: "¿Cómo está compuesta la Mesa de las Cortes de Castilla y León según su Reglamento?",
-        opciones: [
-            "Por el Presidente, dos Vicepresidentes y tres Secretarios",
-            "Por el Presidente, tres Vicepresidentes y dos Secretarios",
-            "Por el Presidente, un Vicepresidente y dos Secretarios",
-            "Por el Presidente y los Portavoces de todos los Grupos Parlamentarios"
+            "Exclusivas, de desarrollo normativo y de ejecución, dentro del marco constitucional y estatutario",
+            "Únicamente competencias de ejecución sin potestad normativa",
+            "Competencias exclusivas sobre defensa nacional y relaciones internacionales",
+            "Competencias plenas sobre legislación mercantil y penal"
         ],
         correcta: 0,
-        explicacion: "Según el Reglamento de las Cortes de Castilla y León, la Mesa está compuesta por el Presidente de las Cortes, dos Vicepresidentes y tres Secretarios."
+        explicacion: "El Estatuto de Autonomía regula competencias exclusivas, de desarrollo normativo y de ejecución de la legislación del Estado."
     },
     {
         tema: 3,
-        pregunta: "¿Cuál es el órgano rector de las Cortes de Castilla y León que ostenta la representación colegiada de la Cámara?",
+        pregunta: "¿Cuál de las siguientes funciones es propia de las Cortes de Castilla y León?",
         opciones: [
-            "La Junta de Portavoces",
-            "La Diputación Permanente",
+            "Aprobar los presupuestos de la Comunidad e impulsar y controlar la acción de la Junta",
+            "Dictar sentencias en materia contencioso-administrativa",
+            "Dirigir la política exterior del Estado",
+            "Expedir el Documento Nacional de Identidad"
+        ],
+        correcta: 0,
+        explicacion: "Entre las funciones esenciales de las Cortes de Castilla y León figuran ejercer la potestad legislativa, aprobar los presupuestos e impulsar y controlar la acción de la Junta."
+    },
+    {
+        tema: 3,
+        pregunta: "¿Cuál de estos es un órgano de las Cortes de Castilla y León?",
+        opciones: [
             "La Mesa de las Cortes",
-            "La Comisión de Reglamento"
+            "El Consejo de Estado",
+            "La Comisión Nacional de los Mercados y la Competencia",
+            "La Audiencia Provincial"
         ],
-        correcta: 2,
-        explicacion: "La Mesa es el órgano rector de la Cámara y ostenta la representación colegiada de la misma en los actos a los que asista."
+        correcta: 0,
+        explicacion: "La Mesa es uno de los órganos rectores de las Cortes de Castilla y León, junto con la Presidencia, la Junta de Portavoces, el Pleno y las Comisiones."
     },
     {
         tema: 3,
-        pregunta: "¿Cuántos Procuradores se requieren como mínimo para constituir un Grupo Parlamentario en las Cortes de Castilla y León?",
-        opciones: [
-            "Cinco Procuradores",
-            "Tres Procuradores",
-            "Dos Procuradores",
-            "Diez Procuradores"
-        ],
-        correcta: 1,
-        explicacion: "Para constituir Grupo Parlamentario se requiere un mínimo de tres Procuradores (art. 20 del Reglamento de las Cortes de CyL). Los que no queden integrados pasan al Grupo Mixto."
-    },
-    {
-        tema: 3,
-        pregunta: "¿Qué órgano vela por los poderes de la Cámara cuando las Cortes de Castilla y León no están reunidas o ha expirado su mandato?",
+        pregunta: "¿Qué órgano de la Cámara reúne a los portavoces de los grupos parlamentarios y a la Presidencia?",
         opciones: [
             "La Junta de Portavoces",
-            "La Diputación Permanente",
-            "La Comisión Legislativa Permanente",
-            "La Secretaría General"
-        ],
-        correcta: 1,
-        explicacion: "La Diputación Permanente vela por los poderes de la Cámara entre períodos de sesiones y cuando hubiera expirado el mandato parlamentario."
-    },
-    {
-        tema: 3,
-        pregunta: "Durante el desarrollo de una votación en el Pleno de las Cortes, ¿qué función corresponde a los Ujieres respecto a las puertas del hemiciclo?",
-        opciones: [
-            "Mantenerlas abiertas para permitir la entrada de prensa",
-            "Cerrar las puertas del salón de sesiones hasta que concluya la votación",
-            "Permitir únicamente la entrada de asesores de grupo",
-            "No intervienen en el control de puertas durante las votaciones"
-        ],
-        correcta: 1,
-        explicacion: "Iniciada una votación, se cierran las puertas del hemiciclo y ningún Procurador puede entrar ni salir hasta que finalice."
-    },
-
-    // TEMA 4: TREBEP Y FUNCIÓN PÚBLICA
-    {
-        tema: 4,
-        pregunta: "Según el Texto Refundido de la Ley del Estatuto Básico del Empleado Público (TREBEP), ¿qué titulación se exige para el acceso al Subgrupo C2?",
-        opciones: [
-            "Título de Bachiller o Técnico",
-            "Título de Graduado en Educación Secundaria Obligatoria",
-            "Título Universitario de Grado",
-            "No se exige titulación académica"
-        ],
-        correcta: 1,
-        explicacion: "El artículo 76 del TREBEP exige el título de Graduado en Educación Secundaria Obligatoria para el Subgrupo C2 (y Bachiller o Técnico para el C1)."
-    },
-    {
-        tema: 4,
-        pregunta: "¿Cuál de los siguientes NO es un deber de los empleados públicos recogido en el Código de Conducta del TREBEP?",
-        opciones: [
-            "Obedecer las instrucciones y órdenes profesionales de los superiores, salvo que constituyan infracción manifiesta del ordenamiento jurídico",
-            "Tratar con atención y respeto a los ciudadanos, a sus superiores y a los restantes empleados públicos",
-            "Mantener sigilo respecto a los asuntos que conozcan por razón de su cargo",
-            "Afiliarse obligatoriamente a un sindicato representativo"
-        ],
-        correcta: 3,
-        explicacion: "La libertad sindical comprende tanto el derecho a afiliarse como el derecho a no afiliarse (art. 28 CE)."
-    },
-    {
-        tema: 4,
-        pregunta: "El abandono del servicio, así como no hacerse cargo voluntariamente de las tareas o funciones que tienen encomendadas, constituye una falta disciplinaria:",
-        opciones: [
-            "Leve",
-            "Grave",
-            "Muy grave",
-            "No es falta disciplinaria si dura menos de 3 días"
-        ],
-        correcta: 2,
-        explicacion: "Según el artículo 95.2.c) del TREBEP, el abandono del servicio es una falta disciplinaria muy grave."
-    },
-    {
-        tema: 4,
-        pregunta: "¿Qué clase de personal realiza funciones expresamente calificadas como de confianza o asesoramiento especial?",
-        opciones: [
-            "Funcionario interino",
-            "Personal laboral temporal",
-            "Personal eventual",
-            "Personal directivo profesional"
-        ],
-        correcta: 2,
-        explicacion: "El artículo 12 del TREBEP define al personal eventual como aquel que, en virtud de nombramiento y con carácter no permanente, solo realiza funciones expresamente calificadas como de confianza o asesoramiento especial."
-    },
-
-    // TEMA 5: IGUALDAD Y PREVENCIÓN DE RIESGOS LABORALES
-    {
-        tema: 5,
-        pregunta: "De acuerdo con la Ley 31/1995, de Prevención de Riesgos Laborales, ¿qué es un 'riesgo laboral grave e inminente'?",
-        opciones: [
-            "Aquel que resulte probable racionalmente que se materialice en un futuro inmediato y pueda suponer un daño grave para la salud de los trabajadores",
-            "Cualquier accidente ocurrido durante el trayecto de ida o vuelta al trabajo",
-            "Una enfermedad profesional diagnosticada tras diez años de servicio",
-            "El uso de pantallas de visualización de datos durante más de 4 horas"
+            "La Intervención General",
+            "La Secretaría de Gobierno",
+            "El Consejo de Cuentas"
         ],
         correcta: 0,
-        explicacion: "Definición exacta contenida en el artículo 4.4 de la Ley 31/1995 de Prevención de Riesgos Laborales."
+        explicacion: "La Junta de Portavoces está integrada por la Presidencia de las Cortes y los portavoces de los grupos parlamentarios constituidos."
     },
     {
-        tema: 5,
-        pregunta: "En la manipulación manual de cargas por parte de un ujier, ¿cuál es el peso máximo que se recomienda no sobrepasar en condiciones ideales de levantamiento?",
+        tema: 4,
+        pregunta: "¿A quién corresponde velar por el mantenimiento del orden dentro del recinto de las Cortes de Castilla y León?",
         opciones: [
-            "15 kg",
-            "25 kg",
-            "40 kg",
-            "50 kg"
-        ],
-        correcta: 1,
-        explicacion: "Según la Guía Técnica del INSST (RD 487/1997), el peso máximo recomendado en condiciones ideales es de 25 kg (y 15 kg para mujeres, trabajadores jóvenes o mayores si se quiere proteger al 95% de la población)."
-    },
-    {
-        tema: 5,
-        pregunta: "Según la Ley Orgánica 3/2007 para la igualdad efectiva de mujeres y hombres, ¿qué se entiende por discriminación indirecta por razón de sexo?",
-        opciones: [
-            "La situación en que se encuentra una persona que sea tratada de manera menos favorable que otra en situación comparable por razón de sexo",
-            "La situación en que una disposición, criterio o práctica aparentemente neutros pone a personas de un sexo en desventaja particular con respecto a personas del otro",
-            "Cualquier comportamiento verbal o físico de naturaleza sexual que atente contra la dignidad",
-            "La denegación de permisos de maternidad o paternidad"
-        ],
-        correcta: 1,
-        explicacion: "El artículo 6.2 de la LO 3/2007 define así la discriminación indirecta (mientras que el 6.1 define la directa)."
-    },
-    {
-        tema: 5,
-        pregunta: "¿Cuál es el agente extintor más adecuado para apagar un fuego en un equipo eléctrico con tensión (por ejemplo, una fotocopiadora conectada)?",
-        opciones: [
-            "Agua a chorro",
-            "Espuma física",
-            "Dióxido de carbono (CO2)",
-            "Agua pulverizada sin aditivos dieléctricos"
-        ],
-        correcta: 2,
-        explicacion: "El CO2 (nieve carbónica) no conduce la electricidad y no deja residuos que dañen los equipos electrónicos."
-    },
-
-    // TEMA 6: FUNCIONES DEL UJIER, REPROGRAFÍA Y CONTROL DE ACCESOS
-    {
-        tema: 6,
-        pregunta: "¿Qué formato de papel de la serie DIN A tiene exactamente la mitad de superficie que un DIN A3?",
-        opciones: [
-            "DIN A2",
-            "DIN A4",
-            "DIN A5",
-            "DIN B4"
-        ],
-        correcta: 1,
-        explicacion: "En la serie DIN A, cada formato tiene exactamente la mitad de superficie que el anterior: un A3 (297 x 420 mm) dividido por la mitad da dos A4 (210 x 297 mm)."
-    },
-    {
-        tema: 6,
-        pregunta: "En el servicio de correspondencia, ¿qué característica define al 'burofax'?",
-        opciones: [
-            "Es un envío ordinario sin registro de entrega",
-            "Permite enviar de forma urgente documentos relevantes con valor probatorio ante terceros respecto a su entrega y contenido",
-            "Solo puede utilizarse para paquetes de más de 5 kilogramos",
-            "Es un servicio exclusivo de mensajería interna entre despachos"
-        ],
-        correcta: 1,
-        explicacion: "El burofax acredita fehacientemente tanto la entrega al destinatario como el contenido del texto enviado (certificación de contenido)."
-    },
-    {
-        tema: 6,
-        pregunta: "Si una fotocopiadora muestra un código de atasco de papel en la unidad fusora, ¿qué precaución fundamental debe tomar el ujier antes de manipularla?",
-        opciones: [
-            "Echar lubricante en los rodillos inmediatamente",
-            "Apagar o abrir siguiendo las indicaciones del fabricante y tener precaución con las altas temperaturas de los rodillos del fusor",
-            "Tirar con fuerza del papel en sentido contrario al avance utilizando un objeto metálico",
-            "Desmontar el tóner y agitarlo vigorosamente sobre la bandeja"
-        ],
-        correcta: 1,
-        explicacion: "La unidad fusora trabaja a temperaturas muy elevadas (en torno a 180-200 ºC) para fijar el tóner al papel, por lo que existe riesgo de quemaduras."
-    },
-    {
-        tema: 6,
-        pregunta: "¿Cuál es la diferencia principal entre una encuadernación en espiral y una encuadernación térmica?",
-        opciones: [
-            "La encuadernación en espiral requiere perforar las hojas e insertar un alambre/plástico helicoidal; la térmica une las hojas mediante calor y cola en el lomo de una carpeta especial",
-            "La térmica solo sirve para 5 hojas y la espiral para 1.000 hojas",
-            "La encuadernación en espiral no permite abrir el documento 360 grados",
-            "No existe diferencia, son sinónimos"
+            "A la Presidencia de las Cortes",
+            "A cada visitante al entrar en la sede",
+            "A los grupos municipales de los ayuntamientos",
+            "A la Junta Electoral de Zona"
         ],
         correcta: 0,
-        explicacion: "La encuadernación en espiral perfora el margen y permite giro completo (360º), mientras que la térmica usa carpetas con adhesivo termofusible."
+        explicacion: "La Presidencia de la Cámara ostenta la representación de las Cortes, dirige los debates y vela por el mantenimiento del orden en el recinto parlamentario."
     },
     {
-        tema: 6,
-        pregunta: "En el control de accesos de un edificio parlamentario como las Cortes de Castilla y León, ante una visita acreditada que desea acceder a la tribuna de invitados del hemiciclo, el ujier deberá:",
+        tema: 4,
+        pregunta: "¿Qué iniciativas parlamentarias sirven para impulsar y controlar la acción de la Junta de Castilla y León?",
         opciones: [
-            "Dejarle pasar sin comprobar su identidad si viene bien vestido",
-            "Comprobar su acreditación o autorización, realizar el control de seguridad establecido y acompañarle o indicarle el acceso asignado",
-            "Retener su DNI original durante toda la sesión plenaria",
-            "Permitirle bajar directamente a los escaños de los Procuradores"
-        ],
-        correcta: 1,
-        explicacion: "El protocolo de seguridad y control de accesos exige verificar la autorización, pasar los controles de seguridad (escáner/arco) y guiar al visitante a la zona habilitada (tribuna de público/invitados), nunca retener el DNI ni permitir acceso al hemiciclo."
-    },
-    {
-        tema: 6,
-        pregunta: "¿Qué medida tiene un folio estándar DIN A4?",
-        opciones: [
-            "210 x 297 mm",
-            "297 x 420 mm",
-            "148 x 210 mm",
-            "215 x 315 mm"
+            "Preguntas, interpelaciones, proposiciones no de ley y mociones",
+            "Reales decretos legislativos y reglamentos municipales",
+            "Demandas civiles y recursos de casación",
+            "Actas notariales y escrituras públicas"
         ],
         correcta: 0,
-        explicacion: "El estándar internacional ISO 216 establece que el tamaño DIN A4 mide 210 milímetros de ancho por 297 milímetros de alto."
+        explicacion: "Las preguntas, interpelaciones, proposiciones no de ley y mociones son instrumentos habituales de impulso y control parlamentario."
+    },
+    {
+        tema: 4,
+        pregunta: "En relación con el acceso y orden en el edificio de las Cortes durante las sesiones, ¿qué es imprescindible?",
+        opciones: [
+            "Respetar las normas de acreditación, orden y reserva establecidas por la Cámara",
+            "Acceder a cualquier sala sin identificar ni acreditar",
+            "Interrumpir el turno de palabra para entregar paquetes no urgentes",
+            "Grabar o difundir sin autorización en zonas restringidas"
+        ],
+        correcta: 0,
+        explicacion: "El funcionamiento ordenado de la Cámara exige respetar las acreditaciones, el orden en las salas y las instrucciones de los órganos y servicios parlamentarios."
+    },
+    {
+        tema: 5,
+        pregunta: "De acuerdo con los principios de actuación de las Administraciones Públicas, ¿con qué criterios deben actuar?",
+        opciones: [
+            "Eficacia, jerarquía, descentralización, desconcentración y coordinación, con sometimiento pleno a la ley y al Derecho",
+            "Arbitrariedad, opacidad y preferencia por el trato desigual",
+            "Inercia administrativa y ausencia de registro documental",
+            "Dependencia exclusiva de criterios partidistas"
+        ],
+        correcta: 0,
+        explicacion: "Las Administraciones Públicas sirven con objetividad los intereses generales y actúan de acuerdo con los principios de eficacia, jerarquía, descentralización, desconcentración y coordinación, con sometimiento pleno a la ley y al Derecho."
+    },
+    {
+        tema: 5,
+        pregunta: "¿Qué derecho asiste a los ciudadanos en sus relaciones con las Administraciones Públicas respecto al trato recibido?",
+        opciones: [
+            "A ser tratados con respeto y deferencia por autoridades y empleados públicos, que han de facilitarles el ejercicio de sus derechos y el cumplimiento de sus obligaciones",
+            "A exigir trámites al margen de la legalidad vigente",
+            "A obtener información confidencial de terceras personas",
+            "A no identificarse cuando la norma exija acreditación"
+        ],
+        correcta: 0,
+        explicacion: "Los ciudadanos tienen derecho a ser tratados con respeto y deferencia por el personal al servicio de las Administraciones Públicas y a recibir orientación clara."
+    },
+    {
+        tema: 5,
+        pregunta: "¿Para qué sirve el registro de entrada y salida de documentos en una oficina pública?",
+        opciones: [
+            "Para dejar constancia oficial de la recepción o remisión de escritos y solicitudes en la fecha y hora correspondientes",
+            "Para destruir los documentos originales tras leerlos",
+            "Para sustituir la firma cuando sea obligatoria",
+            "Para archivar únicamente facturas privadas"
+        ],
+        correcta: 0,
+        explicacion: "El registro deja constancia oficial de la entrada y salida de documentación y solicitudes a efectos de fechas y cómputos."
+    },
+    {
+        tema: 6,
+        pregunta: "¿Qué clases de empleados públicos contempla el Estatuto Básico del Empleado Público (TREBEP)?",
+        opciones: [
+            "Funcionarios de carrera, funcionarios interinos, personal laboral y personal eventual",
+            "Funcionarios de carrera, militares de reemplazo y notarios",
+            "Personal laboral, concejales y jueces de paz",
+            "Funcionarios interinos y procuradores en Cortes"
+        ],
+        correcta: 0,
+        explicacion: "El artículo 8 del TREBEP enumera cuatro clases de empleados públicos: funcionarios de carrera, funcionarios interinos, personal laboral y personal eventual."
+    },
+    {
+        tema: 6,
+        pregunta: "¿Cómo se clasifican con carácter general las faltas disciplinarias en el TREBEP?",
+        opciones: [
+            "Muy graves, graves y leves",
+            "Leves, intermedias y gravísimas",
+            "Ordinarias, extraordinarias y muy graves",
+            "Leves y graves exclusivamente"
+        ],
+        correcta: 0,
+        explicacion: "El régimen disciplinario del TREBEP clasifica las faltas en muy graves, graves y leves."
+    },
+    {
+        tema: 6,
+        pregunta: "¿Qué deber ético y de conducta deben observar los empleados públicos respecto a la información que manejan?",
+        opciones: [
+            "Guardar sigilo de las materias clasificadas o cuya difusión esté prohibida legalmente y mantener la debida discreción",
+            "Comentar los expedientes en redes sociales o tertulias",
+            "Entregar datos personales a cualquiera que los pida de palabra",
+            "Copiar documentación reservada para uso particular"
+        ],
+        correcta: 0,
+        explicacion: "Los empleados públicos deben guardar secreto y discreción sobre los asuntos y datos protegidos que conozcan por razón de su puesto."
+    },
+    {
+        tema: 7,
+        pregunta: "¿Qué es la discriminación indirecta por razón de sexo?",
+        opciones: [
+            "La situación en que una disposición, criterio o práctica aparentemente neutros pone a personas de un sexo en desventaja particular respecto a las del otro, salvo justificación objetiva",
+            "La orden directa de excluir a alguien por su sexo",
+            "Una medida temporal de acción positiva para corregir desigualdades",
+            "La evaluación objetiva de méritos profesionales"
+        ],
+        correcta: 0,
+        explicacion: "La discriminación indirecta se da cuando una norma o práctica aparentemente neutra perjudica de forma desproporcionada a un sexo sin una justificación objetiva y proporcionada."
+    },
+    {
+        tema: 7,
+        pregunta: "¿Qué son las acciones positivas en el ámbito de la igualdad entre mujeres y hombres?",
+        opciones: [
+            "Medidas específicas y temporales dirigidas a eliminar o compensar desigualdades de hecho existentes en el acceso o disfrute de derechos y oportunidades",
+            "Sanciones disciplinarias por retraso en el fichaje",
+            "Normas que impiden el acceso de mujeres a puestos directivos",
+            "Exenciones del cumplimiento de la ley"
+        ],
+        correcta: 0,
+        explicacion: "Las acciones positivas son medidas específicas destinadas a remover obstáculos y compensar desigualdades reales entre mujeres y hombres."
+    },
+    {
+        tema: 7,
+        pregunta: "En la comunicación institucional y atención diaria, ¿qué pauta favorece la igualdad efectiva?",
+        opciones: [
+            "Emplear un trato respetuoso, equitativo y libre de estereotipos sexistas con todas las personas",
+            "Dirigirse con condescendencia según el género de quien consulta",
+            "Asumir roles o cargos por estereotipos de género",
+            "Limitar el acceso a la información por razón de sexo"
+        ],
+        correcta: 0,
+        explicacion: "El trato equitativo, respetuoso y libre de estereotipos forma parte de la igualdad efectiva en el servicio público."
+    },
+    {
+        tema: 8,
+        pregunta: "¿Cuál de estas funciones es característica del puesto de ujier / subalterno?",
+        opciones: [
+            "Atención e información al público, control de accesos, reparto interno de correspondencia y trabajos de reprografía",
+            "Emitir informes jurídicos vinculantes o sentencias",
+            "Aprobar créditos extraordinarios del presupuesto",
+            "Firmar resoluciones de adjudicación contractual"
+        ],
+        correcta: 0,
+        explicacion: "El cuerpo subalterno / ujier realiza tareas de atención e información, vigilancia y control de accesos, reparto interno de documentos y reprografía."
+    },
+    {
+        tema: 8,
+        pregunta: "Al repartir correspondencia o documentación interna en las dependencias de la Cámara, ¿cómo debe proceder el ujier?",
+        opciones: [
+            "Comprobar destinatario y unidad, entregar con diligencia y respetar la confidencialidad de los sobres o expedientes",
+            "Abrir la correspondencia cerrada dirigida a terceros para curiosear",
+            "Dejar documentos sensibles en zonas de paso sin destinatario",
+            "Acumular el reparto durante varios días sin causa justificada"
+        ],
+        correcta: 0,
+        explicacion: "El reparto interno exige comprobar destinatarios, actuar con puntualidad y respetar la integridad y confidencialidad de la documentación."
+    },
+    {
+        tema: 8,
+        pregunta: "¿Qué tareas suelen asociarse al cuidado de dependencias y salas antes o después de las reuniones y sesiones?",
+        opciones: [
+            "Comprobar orden básico, disponibilidad de material, estado de equipos de reprografía/apoyo y cierre de luces y accesos indicados",
+            "Dejar puertas de acceso abiertas sin vigilancia al terminar la jornada",
+            "Manipular instalaciones eléctricas complejas sin habilitación",
+            "Tirar documentos de trabajo sin revisar"
+        ],
+        correcta: 0,
+        explicacion: "El apoyo en salas y dependencias incluye comprobar condiciones básicas de orden y material y cerrar luces y accesos según las instrucciones recibidas."
+    },
+    {
+        tema: 9,
+        pregunta: "Si una persona visitante acude nerviosa o sin conocer el edificio de las Cortes, ¿cuál es la actuación adecuada del ujier?",
+        opciones: [
+            "Recibirla con amabilidad, escuchar su consulta con calma, comprobar si requiere acreditación e indicarle o acompañarla al lugar correcto",
+            "Contestar de forma seca o apresurada",
+            "Impedirle preguntar sin comprobar si tiene cita o acreditación",
+            "Enviarla a una zona restringida sin advertirlo"
+        ],
+        correcta: 0,
+        explicacion: "Una buena atención al público combina empatía, claridad, cortesía y cumplimiento de las normas de acceso del edificio."
+    },
+    {
+        tema: 9,
+        pregunta: "Al atender una llamada telefónica en portería o centralita/recepción, ¿qué conviene hacer?",
+        opciones: [
+            "Saludar identificando la dependencia, escuchar con atención, tomar nota clara si procede y transferir o informar con precisión",
+            "Colgar sin despedirse ni aclarar el motivo de la llamada",
+            "Facilitar datos personales internos a desconocidos",
+            "Hablar con tono brusco aunque la llamada sea reiterada"
+        ],
+        correcta: 0,
+        explicacion: "La atención telefónica profesional requiere saludo claro, escucha activa, exactitud al anotar recados y respeto a la protección de datos."
+    },
+    {
+        tema: 9,
+        pregunta: "¿Qué implica actuar con discreción en las funciones de ujier dentro de una institución parlamentaria?",
+        opciones: [
+            "No divulgar información, visitas, incidencias o asuntos internos conocidos en el ejercicio del puesto",
+            "Contar a familiares o amistades quién ha acudido o qué se ha comentado",
+            "Leer documentos confidenciales por curiosidad",
+            "Comentar opiniones políticas sobre las personas usuarias"
+        ],
+        correcta: 0,
+        explicacion: "La discreción y el sigilo profesional son esenciales en cualquier puesto al servicio de una institución pública y especialmente en una Cámara parlamentaria."
+    },
+    {
+        tema: 10,
+        pregunta: "¿Cuál es la técnica correcta al levantar y trasladar manualmente una caja o paquete?",
+        opciones: [
+            "Aproximar la carga al cuerpo, flexionar las rodillas manteniendo la espalda alineada y evitar giros bruscos del tronco",
+            "Inclinarse hacia delante con las piernas estiradas y girar la cintura con peso",
+            "Sujetar la carga lejos del cuerpo con los brazos rígidos",
+            "Levantar cargas excesivas sin pedir ayuda cuando superan tu capacidad"
+        ],
+        correcta: 0,
+        explicacion: "Para evitar lesiones de espalda conviene acercar la carga al cuerpo, doblar las rodillas, mantener la espalda recta y girar moviendo los pies."
+    },
+    {
+        tema: 10,
+        pregunta: "Si se detecta un riesgo grave e inminente en el puesto o en una zona de paso, ¿qué debe hacerse?",
+        opciones: [
+            "Avisar de inmediato a los responsables/emergencias y, si es necesario para proteger la seguridad, interrumpir la actividad y evacuar según el plan",
+            "Ignorarlo para no interrumpir el trabajo",
+            "Esperar a que ocurra un incidente para actuar",
+            "Bloquear salidas de emergencia con cajas"
+        ],
+        correcta: 0,
+        explicacion: "Ante un riesgo grave e inminente, la prioridad es alertar de inmediato, proteger a las personas y seguir los protocolos de seguridad y evacuación."
+    },
+    {
+        tema: 10,
+        pregunta: "¿Qué medida preventiva ayuda a evitar caídas en pasillos, escaleras y zonas de reprografía o almacén?",
+        opciones: [
+            "Mantener las zonas de paso libres de cajas, cables o líquidos derramados y avisar de inmediato si hay humedad o desperfectos",
+            "Dejar paquetes apilados en pasillos o escaleras",
+            "Correr por las escaleras con documentación en ambas manos",
+            "No señalizar ni limpiar un derrame en el suelo"
+        ],
+        correcta: 0,
+        explicacion: "El orden y la limpieza en pasillos, escaleras y zonas de trabajo son fundamentales para prevenir resbalones, tropiezos y caídas."
     }
 ];

@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
     <header class="navbar">
@@ -16,7 +16,7 @@
                 <span class="badge">50 PLAZAS</span>
                 <div>
                     <h1>Academia Ujier · Cortes de CyL</h1>
-                    <p class="logo-sub">Temario ECLAP · Reglamento y Funciones</p>
+                    <p class="logo-sub">Temario Completo · Reglamento · Atención y Subalternos</p>
                 </div>
             </div>
             <nav aria-label="Navegación principal">
@@ -35,10 +35,13 @@
         <!-- PANEL -->
         <section id="dashboard" class="section active">
             <div class="hero-card">
-                <div class="hero-kicker">Preparación Oposición · Cuerpo Subalterno / Ujier</div>
+                <div class="hero-top-row">
+                    <span class="hero-kicker">Preparación Oposición · Cuerpo Subalterno / Ujier</span>
+                    <span class="hero-tag-soft">10 Temas · Banco de Preguntas Ampliado</span>
+                </div>
                 <h2>Cortes de Castilla y León · 50 Plazas</h2>
                 <p class="hero-lead">
-                    Estudia con esquemas claros y practica con tests por temas y simulacros cronometrados basados en los bloques comunes tipo ECLAP y las funciones específicas de ujier en la Cámara.
+                    Prepara la oposición con un temario completo de 10 temas, esquemas directos, filtros por bloque, tests por tema, repaso de fallos y simulacros cronometrados con penalización.
                 </p>
 
                 <div class="stats-grid">
@@ -63,16 +66,16 @@
                 <div class="hero-actions">
                     <button type="button" class="btn btn-primary" onclick="startSimulacro()">Iniciar Simulacro (30 Preguntas)</button>
                     <button type="button" class="btn btn-secondary" onclick="showSection('tests')">Practicar por Temas</button>
-                    <button type="button" class="btn btn-ghost" onclick="showSection('temario')">Ver Temario</button>
+                    <button type="button" class="btn btn-ghost" onclick="showSection('temario')">Ver los 10 Temas</button>
                 </div>
             </div>
 
             <div class="info-notice">
                 <div class="info-icon">i</div>
                 <div>
-                    <h3>Cómo sacar el máximo partido a la plataforma</h3>
+                    <h3>Rutina de estudio recomendada</h3>
                     <p>
-                        Empieza revisando los puntos clave de cada tema, haz los tests por bloques y usa los simulacros con cronómetro. Cada vez que falles una pregunta, se guardará automáticamente en <strong>Fallos</strong> para que la repases hasta dominarla.
+                        Filtra por bloque en <strong>Temario</strong>, haz tests específicos de cada tema para fijar artículos, órganos y funciones de ujier, y remata con el <strong>Simulacro</strong>. Las preguntas que falles se guardan automáticamente en <strong>Fallos</strong> para repasarlas hasta dominarlas.
                     </p>
                 </div>
             </div>
@@ -81,8 +84,15 @@
         <!-- TEMARIO -->
         <section id="temario" class="section">
             <div class="section-header">
-                <h2>Temario y Puntos Clave</h2>
-                <p>Resumen estructurado de los bloques comunes (ECLAP) y específicos de Ujier y Cortes de Castilla y León.</p>
+                <h2>Temario Completo (10 Temas)</h2>
+                <p>Bloques clave para la oposición de Ujier en las Cortes de Castilla y León: Derecho Constitucional, Administración, Cámara y Funciones Subalternas.</p>
+            </div>
+            <div class="filter-bar" id="temario-filters">
+                <button type="button" class="filter-btn active" onclick="filterTemario('all', this)">Todos (10)</button>
+                <button type="button" class="filter-btn" onclick="filterTemario('Derecho Constitucional y Autonómico', this)">Constitución y Autonomía</button>
+                <button type="button" class="filter-btn" onclick="filterTemario('Cortes de Castilla y León', this)">Cortes de CyL y Reglamento</button>
+                <button type="button" class="filter-btn" onclick="filterTemario('Administración Pública y Igualdad', this)">Administración e Igualdad</button>
+                <button type="button" class="filter-btn" onclick="filterTemario('Funciones de Ujier y Prevención', this)">Ujier, Atención y PRL</button>
             </div>
             <div id="temario-list" class="cards-grid"></div>
         </section>
@@ -91,7 +101,7 @@
         <section id="tests" class="section">
             <div class="section-header">
                 <h2>Tests por Temas y Simulacros</h2>
-                <p>Elige un tema para entrenar con corrección detallada o lanza un simulacro completo.</p>
+                <p>Practica tema a tema con explicación razonada o pon a prueba tu ritmo en un simulacro general.</p>
             </div>
             <div id="tests-selector" class="cards-grid"></div>
         </section>
@@ -151,7 +161,7 @@
         <section id="fallos" class="section">
             <div class="section-header">
                 <h2>Cuaderno de Fallos</h2>
-                <p>Preguntas falladas en tus pruebas anteriores para repasar con su explicación.</p>
+                <p>Repasa las preguntas falladas con su explicación para afianzar conceptos.</p>
             </div>
             <div id="fallos-container"></div>
         </section>

@@ -1,6 +1,7 @@
 let currentQuestions = [];
 let timerInterval = null;
 let timeRemaining = 1800;
+let activeBloqueFilter = 'all';
 let userStats = JSON.parse(localStorage.getItem('ujier_stats')) || {
     testsDone: 0,
     scores: [],
@@ -48,13 +49,24 @@ function updateDashboardStats() {
     }
 }
 
+function filterTemario(bloque, btnEl) {
+    activeBloqueFilter = bloque;
+    document.querySelectorAll('#temario-filters .filter-btn').forEach(btn => btn.classList.remove('active'));
+    if (btnEl) btnEl.classList.add('active');
+    renderTemario();
+}
+
 function renderTemario() {
     const container = document.getElementById('temario-list');
-    container.innerHTML = TEMARIO_DATA.map(tema => `
+    const items = activeBloqueFilter === 'all'
+        ? TEMARIO_DATA
+        : TEMARIO_DATA.filter(t => t.bloque === activeBloqueFilter);
+
+    container.innerHTML = items.map(tema => `
         <article class="card">
             <div>
                 <span class="card-tag">${tema.bloque}</span>
-                <h3>${tema.titulo}</h3>
+                <h3>Tema ${tema.id} · ${tema.titulo}</h3>
                 <p class="card-summary">${tema.resumen}</p>
                 <div class="key-points">
                     <strong>Puntos clave</strong>
@@ -76,7 +88,7 @@ function renderTestsSelector() {
             <article class="card">
                 <div>
                     <span class="card-tag">${tema.bloque}</span>
-                    <h3>Test ${tema.titulo}</h3>
+                    <h3>Tema ${tema.id} · ${tema.titulo}</h3>
                     <p class="card-summary">Batería de ${count} preguntas con corrección y explicación detallada.</p>
                 </div>
                 <button type="button" class="btn btn-primary" onclick="startTemaTest(${tema.id})">Empezar Test (${count})</button>
@@ -89,7 +101,7 @@ function renderTestsSelector() {
             <div>
                 <span class="card-tag card-tag-featured">Simulacro General</span>
                 <h3>Examen Completo Cortes de CyL</h3>
-                <p class="card-summary">Selección aleatoria de hasta 30 preguntas de todos los bloques con cronómetro y penalización.</p>
+                <p class="card-summary">Selección aleatoria de hasta 30 preguntas de los 10 temas con cronómetro y penalización.</p>
             </div>
             <button type="button" class="btn btn-primary" onclick="startSimulacro()">Iniciar Simulacro</button>
         </article>
@@ -112,7 +124,7 @@ function startTemaTest(temaId) {
         .map((q, index) => ({ ...q, originalIndex: index }))
         .filter(q => q.tema === temaId);
 
-    launchQuiz(`Test · ${tema.titulo}`, shuffleArray(questions), 15);
+    launchQuiz(`Test · Tema ${tema.id}: ${tema.titulo}`, shuffleArray(questions), 15);
 }
 
 function startSimulacro() {
