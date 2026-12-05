@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Academia Ujier · Cortes de Castilla y León (50 Plazas)</title>
+    <title>Academia Ujier · Cortes de Castilla y León (22 Temas)</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,16 +13,16 @@
     <header class="navbar">
         <div class="container nav-content">
             <div class="logo">
-                <span class="badge">50 PLAZAS</span>
+                <span class="badge">22 TEMAS</span>
                 <div>
                     <h1>Academia Ujier · Cortes de CyL</h1>
-                    <p class="logo-sub">Temario Completo · Reglamento · Atención y Subalternos</p>
+                    <p class="logo-sub">Constitución · LPAC/LOPDGDD · Estatuto y Reglamento · Protocolo y PRL</p>
                 </div>
             </div>
             <nav aria-label="Navegación principal">
                 <button type="button" class="nav-btn active" data-section="dashboard" onclick="showSection('dashboard')">Panel</button>
-                <button type="button" class="nav-btn" data-section="temario" onclick="showSection('temario')">Temario</button>
-                <button type="button" class="nav-btn" data-section="tests" onclick="showSection('tests')">Tests</button>
+                <button type="button" class="nav-btn" data-section="temario" onclick="showSection('temario')">Temario (22)</button>
+                <button type="button" class="nav-btn" data-section="tests" onclick="showSection('tests')">Tests y Exámenes</button>
                 <button type="button" class="nav-btn" data-section="simulacro" onclick="showSection('simulacro')">Simulacro</button>
                 <button type="button" class="nav-btn" data-section="fallos" onclick="showSection('fallos')">
                     Fallos <span class="pill-count" id="fail-count">0</span>
@@ -37,11 +37,11 @@
             <div class="hero-card">
                 <div class="hero-top-row">
                     <span class="hero-kicker">Preparación Oposición · Cuerpo Subalterno / Ujier</span>
-                    <span class="hero-tag-soft">10 Temas · Banco de Preguntas Ampliado</span>
+                    <span class="hero-tag-soft">22 Temas · Resúmenes Amplios · Guía Ujier Interactiva</span>
                 </div>
-                <h2>Cortes de Castilla y León · 50 Plazas</h2>
+                <h2>Cortes de Castilla y León · Ujier</h2>
                 <p class="hero-lead">
-                    Prepara la oposición con un temario completo de 10 temas, esquemas directos, filtros por bloque, tests por tema, repaso de fallos y simulacros cronometrados con penalización.
+                    Estudia con resúmenes detallados de los 22 temas del programa de Ujier de las Cortes de Castilla y León, filtra por bloque, practica tests por tema, haz simulacros con penalización (-1/3 por fallo) y deja que <strong>Don Ujier</strong> te vaya marcando el procedimiento paso a paso tanto para estudiar como para actuar en la Cámara.
                 </p>
 
                 <div class="stats-grid">
@@ -65,17 +65,17 @@
 
                 <div class="hero-actions">
                     <button type="button" class="btn btn-primary" onclick="startSimulacro()">Iniciar Simulacro (30 Preguntas)</button>
-                    <button type="button" class="btn btn-secondary" onclick="showSection('tests')">Practicar por Temas</button>
-                    <button type="button" class="btn btn-ghost" onclick="showSection('temario')">Ver los 10 Temas</button>
+                    <button type="button" class="btn btn-secondary" onclick="startExamenTipo('cortes_parlamento')">Test Estilo Cortes y Parlamento</button>
+                    <button type="button" class="btn btn-ghost" onclick="showSection('temario')">Estudiar los 22 Temas</button>
                 </div>
             </div>
 
             <div class="info-notice">
                 <div class="info-icon">i</div>
                 <div>
-                    <h3>Rutina de estudio recomendada</h3>
+                    <h3>Cómo sacar partido al programa de 22 temas</h3>
                     <p>
-                        Filtra por bloque en <strong>Temario</strong>, haz tests específicos de cada tema para fijar artículos, órganos y funciones de ujier, y remata con el <strong>Simulacro</strong>. Las preguntas que falles se guardan automáticamente en <strong>Fallos</strong> para repasarlas hasta dominarlas.
+                        En la oposición de Ujier de las Cortes de Castilla y León se evalúan tanto los bloques jurídicos y parlamentarios (CE 1978, Ley 39/2015, LOPDGDD 3/2018, Estatuto y Reglamento de las Cortes) como el bloque propio del puesto (organización de la Cámara, precedencias RD 2099/1983, bandera Ley 39/1981, símbolos Decreto 104/1983 y PRL del Cuerpo Subalterno). Recuerda el criterio habitual: <strong>cada error resta 1/3 de acierto y las preguntas en blanco no penalizan</strong>.
                     </p>
                 </div>
             </div>
@@ -84,24 +84,24 @@
         <!-- TEMARIO -->
         <section id="temario" class="section">
             <div class="section-header">
-                <h2>Temario Completo (10 Temas)</h2>
-                <p>Bloques clave para la oposición de Ujier en las Cortes de Castilla y León: Derecho Constitucional, Administración, Cámara y Funciones Subalternas.</p>
+                <h2>Temario Completo (22 Temas)</h2>
+                <p>Resumen amplio con fechas, artículos, órganos y datos clave de examen, más un botón para desplegar el desarrollo ampliado en cada tarjeta.</p>
             </div>
             <div class="filter-bar" id="temario-filters">
-                <button type="button" class="filter-btn active" onclick="filterTemario('all', this)">Todos (10)</button>
-                <button type="button" class="filter-btn" onclick="filterTemario('Derecho Constitucional y Autonómico', this)">Constitución y Autonomía</button>
-                <button type="button" class="filter-btn" onclick="filterTemario('Cortes de Castilla y León', this)">Cortes de CyL y Reglamento</button>
-                <button type="button" class="filter-btn" onclick="filterTemario('Administración Pública y Igualdad', this)">Administración e Igualdad</button>
-                <button type="button" class="filter-btn" onclick="filterTemario('Funciones de Ujier y Prevención', this)">Ujier, Atención y PRL</button>
+                <button type="button" class="filter-btn active" onclick="filterTemario('all', this)">Todos (22)</button>
+                <button type="button" class="filter-btn" onclick="filterTemario('Bloque 1 · Derecho Constitucional y Fuentes', this)">Bloque 1 · CE y Fuentes (1-4)</button>
+                <button type="button" class="filter-btn" onclick="filterTemario('Bloque 2 · Procedimiento y Protección de Datos', this)">Bloque 2 · LPAC y LOPDGDD (5-8)</button>
+                <button type="button" class="filter-btn" onclick="filterTemario('Bloque 3 · Estatuto, Junta y Cortes de CyL', this)">Bloque 3 · Estatuto y Cortes (9-17)</button>
+                <button type="button" class="filter-btn" onclick="filterTemario('Bloque 4 · Personal, Protocolo y PRL Ujier', this)">Bloque 4 · Personal, Protocolo y PRL (18-22)</button>
             </div>
             <div id="temario-list" class="cards-grid"></div>
         </section>
 
-        <!-- TESTS POR TEMAS -->
+        <!-- TESTS Y EXÁMENES -->
         <section id="tests" class="section">
             <div class="section-header">
-                <h2>Tests por Temas y Simulacros</h2>
-                <p>Practica tema a tema con explicación razonada o pon a prueba tu ritmo en un simulacro general.</p>
+                <h2>Tests por Temas y Baterías de Examen</h2>
+                <p>Elige pruebas específicas de tipo examen parlamentario/administrativo, practica cualquier tema de los 22 o lanza un simulacro general.</p>
             </div>
             <div id="tests-selector" class="cards-grid"></div>
         </section>
@@ -112,7 +112,7 @@
                 <div class="quiz-header">
                     <div>
                         <span class="quiz-tag" id="quiz-title">Simulacro de Examen</span>
-                        <p class="quiz-subtitle" id="quiz-subtitle">Criterio de corrección habitual: cada 3 fallos resta 1 acierto.</p>
+                        <p class="quiz-subtitle" id="quiz-subtitle">Corrección: cada 3 fallos resta 1 acierto · Preguntas en blanco no penalizan.</p>
                     </div>
                     <div class="timer-box" id="timer-box">
                         <span class="timer-label">Tiempo</span>
@@ -161,15 +161,58 @@
         <section id="fallos" class="section">
             <div class="section-header">
                 <h2>Cuaderno de Fallos</h2>
-                <p>Repasa las preguntas falladas con su explicación para afianzar conceptos.</p>
+                <p>Repasa las preguntas falladas con su explicación para consolidar los detalles de examen.</p>
             </div>
             <div id="fallos-container"></div>
         </section>
     </main>
 
+    <!-- MUÑECO INTERACTIVO: DON UJIER -->
+    <aside class="mascot-dock" id="mascot-dock" aria-label="Asistente interactivo Don Ujier">
+        <div class="mascot-bubble hidden" id="mascot-bubble">
+            <div class="mascot-bubble-top">
+                <span class="mascot-mode-pill" id="mascot-mode-pill">Modo Estudio</span>
+                <span class="mascot-step-counter" id="mascot-step-counter">Paso 1/4</span>
+            </div>
+            <h4 class="mascot-proc-title" id="mascot-proc-title">Procedimiento: Rutina de Estudio</h4>
+            <p class="mascot-text" id="mascot-text">
+                ¡Hola! Soy <strong>Don Ujier</strong>. Sin agobios: vamos paso a paso. Primero lee el resumen del tema y anota 3 datos clave (fechas, artículos o mayorías).
+            </p>
+            <div class="mascot-controls">
+                <button type="button" class="mascot-btn mascot-btn-step" onclick="prevMascotStep()">← Paso ant.</button>
+                <button type="button" class="mascot-btn mascot-btn-primary" onclick="nextMascotStep()">Siguiente paso →</button>
+                <button type="button" class="mascot-btn mascot-btn-soft" onclick="switchMascotProcedure()">Otro procedimiento</button>
+            </div>
+            <div class="mascot-quick-modes">
+                <button type="button" class="mascot-chip" onclick="setMascotProcedure('estudio')">Estudiar</button>
+                <button type="button" class="mascot-chip" onclick="setMascotProcedure('test')">Hacer test (-1/3)</button>
+                <button type="button" class="mascot-chip" onclick="setMascotProcedure('camara')">En la Cámara</button>
+                <button type="button" class="mascot-chip" onclick="setMascotProcedure('prl')">Seguridad y PRL</button>
+            </div>
+        </div>
+
+        <button type="button" class="mascot-fab" id="mascot-fab" onclick="toggleMascotBubble()" title="Hablar con Don Ujier">
+            <div class="ujier-avatar" id="ujier-avatar" aria-hidden="true">
+                <div class="ujier-hat"></div>
+                <div class="ujier-head">
+                    <span class="ujier-eye left"></span>
+                    <span class="ujier-eye right"></span>
+                    <span class="ujier-smile"></span>
+                </div>
+                <div class="ujier-suit">
+                    <span class="ujier-tie"></span>
+                </div>
+            </div>
+            <div class="mascot-fab-label">
+                <strong>Don Ujier</strong>
+                <small id="mascot-fab-sub">Guía de pasos</small>
+            </div>
+        </button>
+    </aside>
+
     <footer>
         <div class="container footer-content">
-            <p>Academia Ujier · Cortes de Castilla y León (50 Plazas)</p>
+            <p>Academia Ujier · Cortes de Castilla y León (Programa de 22 Temas)</p>
             <span>Progreso guardado en este navegador</span>
         </div>
     </footer>
